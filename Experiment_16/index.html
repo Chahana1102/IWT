@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coding Club | Pseudo-classes and Pseudo-elements</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: "Segoe UI", Arial, sans-serif; background-color: #f4f6fa; color: #2b3445; max-width: 760px; margin: 20px auto; padding: 0 15px; line-height: 1.6; }
+    ::selection { background-color: #ffd54f; color: #14213d; }
+    h1 { background-color: #14213d; color: #ffffff; text-align: center; padding: 18px; margin: 0 0 14px; font-size: 1.6rem; }
+    h1::after { content: ""; display: block; width: 60px; height: 4px; background-color: #ffb347; margin: 8px auto 0; }
+    section { background-color: #ffffff; border: 1px solid #d5dbe6; border-left: 5px solid #274472; padding: 16px; margin-bottom: 14px; }
+    h2 { margin: 0 0 8px; color: #274472; font-size: 1.15rem; }
+    .intro::first-letter { float: left; font-size: 2.4rem; font-weight: bold; line-height: 1; color: #b21f4d; margin-right: 6px; }
+    .intro::first-line { font-weight: 600; }
+    ul { list-style: none; margin: 0; padding: 0; }
+    .events li { position: relative; padding: 8px 30px; border-bottom: 1px solid #d5dbe6; }
+    .events li::before { content: "\2713"; position: absolute; left: 8px; color: #2e8b4a; font-weight: bold; }
+    .events li:first-child { font-weight: bold; }
+    .events li:nth-child(even) { background-color: #f4f6fa; }
+    .events li:last-child { border-bottom: none; }
+    .events li:hover { background-color: #eaf0fa; }
+    .events li.new::after { content: "NEW"; margin-left: 8px; padding: 1px 6px; background-color: #b21f4d; color: #ffffff; font-size: 0.7rem; vertical-align: middle; }
+    a { color: #1d6fd1; }
+    a:hover { color: #b21f4d; text-decoration: none; }
+    a:focus-visible { outline: 3px solid #1d6fd1; outline-offset: 2px; }
+    a[href^="https"]::after { content: " \2197"; }
+    blockquote { margin: 0; padding: 8px 16px; background-color: #eaf0fa; font-style: italic; }
+    blockquote::before { content: "\201C"; font-size: 2rem; color: #274472; line-height: 0; vertical-align: -0.35em; margin-right: 4px; }
+    blockquote::after { content: "\201D"; font-size: 2rem; color: #274472; line-height: 0; vertical-align: -0.35em; margin-left: 4px; }
+    label { display: block; font-weight: 600; margin: 10px 0 4px; }
+    label.req::after { content: " *"; color: #c62828; }
+    label.check { font-weight: 400; }
+    input[type="text"], input[type="email"] { width: 100%; padding: 8px; border: 1px solid #6b7280; font-family: inherit; }
+    input::placeholder { color: #8a94a8; font-style: italic; }
+    input:focus { outline: none; border-color: #1d6fd1; box-shadow: 0 0 0 3px #cfe3ff; }
+    input:valid:not(:placeholder-shown) { border-color: #2e8b4a; }
+    input:invalid:not(:placeholder-shown) { border-color: #c62828; }
+    .check input:checked + span { font-weight: bold; color: #2e8b4a; }
+    button { padding: 10px 22px; margin: 12px 8px 0 0; border: none; background-color: #274472; color: #ffffff; font-family: inherit; font-weight: bold; cursor: pointer; }
+    button:hover { background-color: #14213d; }
+    button:active { background-color: #b21f4d; }
+    button:disabled { background-color: #b0b6c0; cursor: not-allowed; }
+  </style>
+</head>
+<body>
+  <h1>Coding Club</h1>
+  <section>
+    <h2>About Us</h2>
+    <p class="intro">We are a student group at Chitkara University that learns coding together. Every week we meet to build small projects and help each other grow.</p>
+  </section>
+  <section>
+    <h2>Upcoming Events</h2>
+    <ul class="events">
+      <li class="new">Python workshop</li>
+      <li>HTML and CSS bootcamp</li>
+      <li class="new">24-hour hackathon</li>
+      <li>Quiz night</li>
+    </ul>
+  </section>
+  <section>
+    <h2>Useful Links</h2>
+    <ul>
+      <li><a href="https://developer.mozilla.org">MDN Web Docs</a></li>
+      <li><a href="https://www.w3.org">W3C</a></li>
+      <li><a href="#join">Jump to the join form</a></li>
+    </ul>
+  </section>
+  <section>
+    <h2>Our Motto</h2>
+    <blockquote>Small steps every day build big projects.</blockquote>
+  </section>
+  <section id="join">
+    <h2>Join the Club</h2>
+    <form>
+      <label class="req" for="name">Full name</label>
+      <input type="text" id="name" placeholder="Enter your name" required>
+      <label class="req" for="email">Email</label>
+      <input type="email" id="email" placeholder="name@example.com" required>
+      <label class="check"><input type="checkbox"> <span>Send me club updates</span></label>
+      <button type="button">Join now</button>
+      <button type="button" disabled>Waitlist (closed)</button>
+    </form>
+  </section>
+</body>
+</html>

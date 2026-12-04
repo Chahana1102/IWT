@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal | Chitkara University</title>
+  <style>
+    body { font-family: "Segoe UI", Arial, sans-serif; background: #f4f6fa; color: #1f2937; max-width: 700px; margin: 20px auto; padding: 0 15px; line-height: 1.6; }
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid #1d6fd1; outline-offset: 2px; }
+    .skip { position: absolute; left: -999px; background: #fff; padding: 8px 14px; }
+    .skip:focus { left: 10px; top: 10px; }
+    header { background: #14213d; color: #fff; padding: 12px 18px; display: flex; align-items: center; gap: 12px; }
+    header img { width: 44px; height: 44px; }
+    header h1 { margin: 0; font-size: 1.3rem; }
+    nav { background: #274472; margin-bottom: 14px; }
+    nav a { display: inline-block; color: #fff; text-decoration: none; padding: 11px 16px; }
+    nav a[aria-current="page"] { background: #14213d; text-decoration: underline; }
+    nav a:focus-visible { outline-color: #fff; outline-offset: -4px; }
+    section { background: #fff; border: 1px solid #d5dbe6; border-left: 4px solid #274472; padding: 14px; margin-bottom: 14px; }
+    h2 { margin: 0 0 8px; color: #14213d; font-size: 1.15rem; }
+    table { width: 100%; border-collapse: collapse; }
+    caption { text-align: left; font-weight: 600; }
+    th, td { border: 1px solid #d5dbe6; padding: 7px; text-align: left; }
+    thead th { background: #14213d; color: #fff; }
+    label { display: block; font-weight: 600; margin: 10px 0 4px; }
+    fieldset label { display: inline-block; font-weight: 400; margin-right: 14px; }
+    select, textarea { width: 100%; padding: 8px; border: 1px solid #6b7280; font-family: inherit; box-sizing: border-box; }
+    [aria-invalid="true"] { border: 2px solid #c62828; }
+    .note { padding: 9px 12px; border-left: 4px solid; }
+    .ok { background: #e1f5e6; border-color: #2e8b4a; color: #14532a; }
+    .err { background: #fde8e8; border-color: #c62828; color: #7a1010; }
+    .btn { padding: 10px 20px; border: none; font-family: inherit; font-weight: 600; cursor: pointer; margin-top: 12px; background: #274472; color: #fff; }
+    footer { background: #14213d; color: #fff; text-align: center; padding: 10px; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header>
+    <img src="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27><rect width=%27100%27 height=%27100%27 fill=%27%23274472%27/><text x=%2750%27 y=%2772%27 font-size=%2770%27 text-anchor=%27middle%27 fill=%27white%27>C</text></svg>" alt="Chitkara University logo">
+    <h1>Student Portal</h1>
+  </header>
+  <nav aria-label="Main menu">
+    <a href="#results" aria-current="page">Results</a>
+    <a href="#request">Request</a>
+  </nav>
+  <main id="main">
+    <section id="results" aria-labelledby="h1">
+      <h2 id="h1">Latest Results</h2>
+      <table>
+        <caption>Marks for this semester</caption>
+        <thead><tr><th scope="col">Subject</th><th scope="col">Marks</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Programming in C</th><td>88 / 100</td></tr>
+          <tr><th scope="row">Web Technologies</th><td>92 / 100</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section id="request" aria-labelledby="h2">
+      <h2 id="h2">Submit a Request</h2>
+      <p id="ok" class="note ok" role="status" hidden>Request submitted.</p>
+      <p id="err" class="note err" role="alert" hidden></p>
+      <form id="f" novalidate>
+        <label for="type">Request type (required)</label>
+        <select id="type" required>
+          <option value="">Select a type</option>
+          <option>Bonafide certificate</option>
+          <option>Fee receipt</option>
+        </select>
+        <label for="details">Details (required, at least 10 characters)</label>
+        <textarea id="details" rows="3" required></textarea>
+        <fieldset>
+          <legend>Contact me by</legend>
+          <label><input type="radio" name="c" checked> Email</label>
+          <label><input type="radio" name="c"> Phone</label>
+        </fieldset>
+        <button type="submit" class="btn">Submit request</button>
+      </form>
+    </section>
+  </main>
+  <footer><p>&copy; 2026 Chitkara University</p></footer>
+  <script>
+    const f = document.getElementById('f'), t = document.getElementById('type'), d = document.getElementById('details');
+    const err = document.getElementById('err'), ok = document.getElementById('ok');
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      ok.hidden = true;
+      t.removeAttribute('aria-invalid');
+      d.removeAttribute('aria-invalid');
+      let bad = null;
+      if (t.value === '') { bad = t; err.textContent = 'Select a request type.'; }
+      else if (d.value.trim().length < 10) { bad = d; err.textContent = 'Enter at least 10 characters.'; }
+      if (bad) { err.hidden = false; bad.setAttribute('aria-invalid', 'true'); bad.focus(); return; }
+      err.hidden = true; ok.hidden = false; f.reset();
+    });
+  </script>
+</body>
+</html>

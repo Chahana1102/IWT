@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Daily | News Portal</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; background-color: #f4f6fa; color: #2b3445; line-height: 1.6; }
+    header { background-color: #14213d; color: #ffffff; padding: 0.8rem 5%; }
+    header h1 { margin: 0; font-size: 1.4rem; }
+    nav a { display: block; color: #ffffff; text-decoration: none; padding: 0.6em 0; border-top: 1px solid #3b5f98; }
+    .hero { background-color: #274472; color: #ffffff; min-height: 30vh; padding: 2rem 5%; display: flex; flex-direction: column; justify-content: center; }
+    .hero h2 { font-size: clamp(1.4rem, 5vw, 2.6rem); margin: 0 0 0.5rem; }
+    .hero p { margin: 0; max-width: 40em; }
+    .layout { width: 90%; max-width: 1100px; margin: 1.5rem auto; display: grid; gap: 1.5rem; }
+    .articles { display: grid; gap: 1rem; }
+    article { background-color: #ffffff; border: 1px solid #d5dbe6; padding: 1rem; }
+    .thumb { aspect-ratio: 16 / 9; background-color: #9fb8e8; margin-bottom: 0.7rem; }
+    article:nth-child(even) .thumb { background-color: #f2a7c0; }
+    article h3 { margin: 0 0 0.4rem; font-size: 1.1rem; color: #14213d; }
+    article p { margin: 0; font-size: 0.95rem; }
+    aside { background-color: #fff3c4; border: 1px solid #e0c870; padding: 1rem; align-self: start; }
+    aside h3 { margin: 0 0 0.5rem; color: #14213d; }
+    aside ol { margin: 0; padding-left: 1.2rem; }
+    footer { background-color: #14213d; color: #c9d3e6; text-align: center; padding: 1rem; }
+    @media (min-width: 600px) {
+      nav { display: flex; gap: 1.5rem; }
+      nav a { border-top: none; }
+      .articles { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (min-width: 900px) {
+      header { display: flex; justify-content: space-between; align-items: center; }
+      .hero { min-height: 40vh; }
+      .layout { grid-template-columns: 3fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Campus Daily</h1>
+    <nav aria-label="Main menu">
+      <a href="#">Home</a>
+      <a href="#">Campus</a>
+      <a href="#">Sports</a>
+      <a href="#">Events</a>
+    </nav>
+  </header>
+  <section class="hero">
+    <h2>Latest Headlines</h2>
+    <p>Stay updated with news, results and events from around the university.</p>
+  </section>
+  <main class="layout">
+    <section class="articles">
+      <article>
+        <div class="thumb"></div>
+        <h3>Tech Fest 2026 begins</h3>
+        <p>Students from 20 colleges join the three-day event.</p>
+      </article>
+      <article>
+        <div class="thumb"></div>
+        <h3>New library timings</h3>
+        <p>The library now stays open until 9 PM on weekdays.</p>
+      </article>
+      <article>
+        <div class="thumb"></div>
+        <h3>Cricket team wins finals</h3>
+        <p>The university team won by 24 runs on Sunday.</p>
+      </article>
+      <article>
+        <div class="thumb"></div>
+        <h3>Placement drive next week</h3>
+        <p>Ten companies will visit the campus for interviews.</p>
+      </article>
+    </section>
+    <aside>
+      <h3>Trending</h3>
+      <ol>
+        <li>Exam schedule released</li>
+        <li>Hostel admissions open</li>
+        <li>Coding contest on Friday</li>
+      </ol>
+    </aside>
+  </main>
+  <footer>&copy; 2026 Campus Daily</footer>
+</body>
+</html>

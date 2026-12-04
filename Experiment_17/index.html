@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tech Fest 2026 | CSS Animations</title>
+  <style>
+    body { font-family: "Segoe UI", Arial, sans-serif; background-color: #f4f6fa; color: #2b3445; max-width: 700px; margin: 20px auto; padding: 0 15px; }
+    @keyframes slideIn { from { opacity: 0; transform: translateY(-20px); } to { opacity: 1; transform: none; } }
+    @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.08); } }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    header { background-color: #14213d; color: #ffffff; text-align: center; padding: 24px; }
+    header h1 { margin: 0 0 12px; animation: slideIn 0.8s ease-out; }
+    .btn { padding: 10px 22px; border: none; background-color: #b21f4d; color: #ffffff; font-weight: bold; cursor: pointer; transition: transform 0.2s, background-color 0.3s; }
+    .btn:hover { transform: translateY(-3px) scale(1.05); background-color: #8f1a3f; }
+    .btn:active { transform: scale(0.95); }
+    header .btn { animation: pulse 2s ease-in-out infinite; }
+    .row { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
+    .pic { width: 200px; overflow: hidden; border: 2px solid #274472; }
+    .pic img { display: block; width: 100%; transition: transform 0.5s ease; }
+    .pic:hover img { transform: scale(1.15) rotate(3deg); }
+    .card { flex: 1; min-width: 150px; background-color: #eaf0fa; border: 2px solid #274472; padding: 14px; transition: transform 0.3s, box-shadow 0.3s; }
+    .card:hover { transform: translateY(-8px); box-shadow: 0 10px 16px rgba(20, 33, 61, 0.25); }
+    .spinner { width: 36px; height: 36px; margin: 20px auto; border: 4px solid #d5dbe6; border-top-color: #274472; border-radius: 50%; animation: spin 1s linear infinite; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Tech Fest 2026</h1>
+    <button type="button" class="btn">Register now</button>
+  </header>
+  <div class="row">
+    <div class="pic">
+      <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200'><rect width='300' height='200' fill='%23274472'/><circle cx='150' cy='100' r='50' fill='white' opacity='0.8'/></svg>" alt="Blue poster with a white circle">
+    </div>
+    <article class="card"><h3>Hackathon</h3><p>Build a project in 24 hours.</p></article>
+    <article class="card"><h3>Workshops</h3><p>Learn Python, HTML and CSS.</p></article>
+  </div>
+  <div class="spinner" role="status" aria-label="Loading"></div>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tech Fest 2026</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; background: #f4f6fa; }
+    header { background: #14213d; color: #fff; text-align: center; padding: 12px; }
+    main { max-width: 900px; margin: auto; padding: 16px; }
+    video, audio { width: 100%; max-width: 100%; display: block; }
+    .box { display: flex; align-items: center; justify-content: center; color: #fff; font-weight: bold; text-align: center; }
+    .banner { background: #274472; height: 220px; font-size: 2rem; }
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+    .gallery .box { height: 140px; font-size: 1.2rem; }
+    .red { background: #b21f4d; }
+    .green { background: #2e8b4a; }
+    .yellow { background: #d99100; }
+  </style>
+</head>
+<body>
+  <header><h1>Tech Fest 2026</h1></header>
+  <main>
+    <div class="box banner">Welcome to Tech Fest 2026</div>
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <div class="box red">Hackathon</div>
+      <div class="box green">Workshop</div>
+      <div class="box yellow">Quiz Night</div>
+    </div>
+    <h2>Event Highlights</h2>
+    <video controls preload="none" width="1280" height="720">
+      <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+    </video>
+    <h2>Theme Song</h2>
+    <audio controls preload="none">
+      <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+    </audio>
+  </main>
+</body>
+</html>

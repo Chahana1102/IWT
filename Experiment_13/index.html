@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | Card Layout</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: "Segoe UI", Arial, sans-serif; background-color: #f4f6fa; color: #2b3445; max-width: 800px; margin: 20px auto; padding: 0 15px; line-height: 1.5; }
+    h1 { background-color: #14213d; color: #ffffff; text-align: center; padding: 18px; margin: 0 0 10px; font-size: 1.6rem; }
+    h2 { color: #274472; font-size: 1.1rem; text-align: center; margin: 20px 0 6px; }
+    .cards { display: flex; flex-wrap: wrap; justify-content: center; }
+    .card { width: 220px; height: 280px; margin: 10px; padding: 16px; border: 2px solid #274472; background-color: #ffffff; }
+    .card h3 { margin: 0 0 8px; color: #14213d; font-size: 1.1rem; }
+    .card p { margin: 0 0 12px; font-size: 0.9rem; }
+    .card.popular { border: 3px solid #b21f4d; background-color: #fff5f8; }
+    .price { background-color: #eaf0fa; padding: 6px; text-align: center; font-weight: bold; color: #14213d; }
+    .btn { display: block; width: 100%; margin-top: 14px; padding: 9px; border: none; background-color: #274472; color: #ffffff; font-family: inherit; font-weight: bold; cursor: pointer; }
+    .demo { width: 200px; margin: 10px; padding: 20px; border: 5px solid #14213d; background-color: #dbe9ff; font-size: 0.9rem; }
+    .cb { box-sizing: content-box; }
+    .bb { box-sizing: border-box; }
+  </style>
+</head>
+<body>
+  <h1>Our Services</h1>
+  <section class="cards">
+    <article class="card">
+      <h3>Web Design</h3>
+      <p>Responsive websites built with HTML5 and CSS3.</p>
+      <div class="price">&#8377;4,999</div>
+      <button type="button" class="btn">Order now</button>
+    </article>
+    <article class="card popular">
+      <h3>Cloud Hosting</h3>
+      <p>Fast and secure hosting for one full year.</p>
+      <div class="price">&#8377;1,999</div>
+      <button type="button" class="btn">Order now</button>
+    </article>
+    <article class="card">
+      <h3>App Development</h3>
+      <p>Simple Android apps for your college project.</p>
+      <div class="price">&#8377;9,999</div>
+      <button type="button" class="btn">Order now</button>
+    </article>
+  </section>
+  <h2>box-sizing: content-box vs border-box</h2>
+  <section class="cards">
+    <div class="demo cb">content-box: width 200px + padding 40px + border 10px = 250px total</div>
+    <div class="demo bb">border-box: width 200px total, padding and border are inside</div>
+  </section>
+</body>
+</html>

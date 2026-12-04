@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chitkara College</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; margin: 0; color: #2b3445; }
+    header { background-color: #14213d; color: #ffffff; text-align: center; padding: 20px; }
+    header h1 { margin: 0 0 6px; font-size: 24px; }
+    header p { margin: 0 0 8px; font-size: 16px; }
+    .alert { color: #ff6b6b; font-weight: bold; margin: 0; }
+    nav { background-color: #274472; padding: 6px 12px; }
+    nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 12px; }
+    nav a { display: inline-block; padding: 6px 8px; color: #ffffff; text-decoration: none; }
+    .container::after { content: ""; display: block; clear: both; }
+    .main { float: left; width: 70%; padding: 20px; background-color: #ffffff; }
+    .side { float: left; width: 30%; padding: 20px; background-color: #eaf0fa; font-size: 14px; }
+    img { max-width: 100%; height: auto; display: block; margin: 10px 0; }
+    footer { background-color: #14213d; color: #ffffff; text-align: center; padding: 12px; }
+    @media (max-width: 700px) {
+      .main, .side { float: none; width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Chitkara College</h1>
+    <p>Welcome Students</p>
+    <p class="alert">Admissions open</p>
+  </header>
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="https://www.chitkara.edu.in" target="_blank">Official Site</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="container">
+    <main class="main" id="main-content">
+      <h2 id="about">About Us</h2>
+      <p>We offer <strong>quality education</strong> in technology and management.</p>
+      <img src="campus.jpg" alt="Chitkara College Campus">
+      <h2 id="courses">Courses</h2>
+      <ul>
+        <li>B.Tech CSE</li>
+        <li>MBA</li>
+      </ul>
+      <h3 id="contact">Contact</h3>
+      <p>Chitkara University, Rajpura, Punjab</p>
+    </main>
+    <aside class="side" id="sidebar">
+      <h3>Notices</h3>
+      <p>Exams start 10 December.</p>
+    </aside>
+  </div>
+  <footer>&copy; 2026 Chitkara College</footer>
+</body>
+</html>

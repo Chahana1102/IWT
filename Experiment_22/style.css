@@ -1,0 +1,8 @@
+.hero {
+  background: linear-gradient(135deg, #1f3a5f, #2d5286);
+  color: #fff;
+}
+:focus-visible {
+  outline: 3px solid #ffbf47;
+  outline-offset: 2px;
+}

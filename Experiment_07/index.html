@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration | Chitkara University</title>
+  <style>
+    body { font-family: Georgia, serif; background: #eef2fb; color: #26304d; max-width: 600px; margin: 20px auto; padding: 0 15px; }
+    header { background: #1a2a6c; color: #fff; text-align: center; padding: 16px; }
+    form { background: #dbe9ff; padding: 18px; }
+    p { margin: 0 0 12px; }
+    label { font-weight: bold; }
+    small { display: block; color: #555; }
+    input[type=text], input[type=email], input[type=password], input[type=tel], input[type=number], select, textarea { width: 100%; padding: 7px; margin-top: 4px; box-sizing: border-box; }
+    input:invalid { border: 2px solid #d32f2f; }
+    input:valid { border: 2px solid #2e7d32; }
+    .btn { padding: 9px 20px; border: none; color: #fff; font-weight: bold; cursor: pointer; }
+    .reg { background: #1a2a6c; }
+    .clr { background: #b21f4d; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Student Registration</h1>
+    <p>Chitkara University</p>
+  </header>
+  <form action="#" method="post">
+    <p>
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" required minlength="3" maxlength="30" pattern="[A-Za-z ]+" title="Letters and spaces only" placeholder="Enter your name">
+    </p>
+    <p>
+      <label for="roll">Roll Number</label>
+      <input type="text" id="roll" name="roll" required pattern="[0-9]{10}" title="Enter exactly 10 digits" placeholder="10 digits">
+    </p>
+    <p>
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required placeholder="name@example.com">
+    </p>
+    <p>
+      <label for="phone">Mobile Number</label>
+      <input type="tel" id="phone" name="phone" required pattern="[6-9][0-9]{9}" maxlength="10" title="10 digits starting with 6 to 9" placeholder="9876543210">
+    </p>
+    <p>
+      <label for="age">Age</label>
+      <input type="number" id="age" name="age" required min="17" max="30" placeholder="17 to 30">
+    </p>
+    <p>
+      <label for="pass">Password</label>
+      <input type="password" id="pass" name="pass" required minlength="8" maxlength="20" pattern="(?=.*[0-9])(?=.*[A-Za-z]).{8,}" title="At least 8 characters with a letter and a number">
+      <small>At least 8 characters, with a letter and a number</small>
+    </p>
+    <p>
+      <label>Gender</label><br>
+      <input type="radio" id="f" name="gender" value="female" required> <label for="f">Female</label>
+      <input type="radio" id="m" name="gender" value="male"> <label for="m">Male</label>
+      <input type="radio" id="o" name="gender" value="other"> <label for="o">Other</label>
+    </p>
+    <p>
+      <label for="course">Course</label>
+      <select id="course" name="course" required>
+        <option value="">Select course</option>
+        <option value="cse">B.Tech CSE</option>
+        <option value="mba">MBA</option>
+        <option value="pharm">B.Pharm</option>
+      </select>
+    </p>
+    <p>
+      <label for="address">Address</label>
+      <textarea id="address" name="address" rows="3" required minlength="10" maxlength="150" placeholder="10 to 150 characters"></textarea>
+    </p>
+    <p>
+      <input type="checkbox" id="terms" name="terms" required>
+      <label for="terms">I agree to the terms and conditions</label>
+    </p>
+    <button type="submit" class="btn reg">Register</button>
+    <button type="reset" class="btn clr">Clear</button>
+  </form>
+</body>
+</html>

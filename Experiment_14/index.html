@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Cafe | Flexbox Menu</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; margin: 0; background: #f4f6fa; color: #2b3445; }
+    header { background: #14213d; color: #fff; text-align: center; padding: 18px; }
+    h1 { margin: 0; font-size: 1.6rem; }
+    .cats { display: flex; flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 10px; padding: 14px; }
+    .cats a { text-decoration: none; background: #274472; color: #fff; padding: 8px 14px; font-weight: bold; }
+    .menu { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; max-width: 900px; margin: 0 auto 24px; padding: 0 15px; }
+    .card { flex: 1 1 240px; max-width: 270px; background: #fff; border: 1px solid #d5dbe6; padding: 14px; display: flex; flex-direction: column; justify-content: space-between; }
+    .card h2 { margin: 0 0 6px; font-size: 1.1rem; color: #14213d; }
+    .card p { margin: 0 0 12px; font-size: 0.9rem; }
+    .price { font-weight: bold; color: #b21f4d; }
+    footer { background: #14213d; color: #fff; text-align: center; padding: 12px; }
+  </style>
+</head>
+<body>
+  <header><h1>Campus Cafe Menu</h1></header>
+  <nav class="cats">
+    <a href="#snacks">Snacks</a>
+    <a href="#beverages">Beverages</a>
+  </nav>
+  <main id="snacks" class="menu">
+    <article class="card"><div><h2>Veg Sandwich</h2><p>Grilled bread with fresh veggies and cheese.</p></div><div class="price">&#8377;70</div></article>
+    <article class="card"><div><h2>Masala Maggi</h2><p>Hot noodles cooked with spices and veggies.</p></div><div class="price">&#8377;60</div></article>
+    <article class="card"><div><h2>French Fries</h2><p>Crispy salted potato fries served hot.</p></div><div class="price">&#8377;80</div></article>
+  </main>
+  <section id="beverages" class="menu">
+    <article class="card"><div><h2>Cold Coffee</h2><p>Chilled blended coffee with milk and ice.</p></div><div class="price">&#8377;90</div></article>
+    <article class="card"><div><h2>Masala Chai</h2><p>Traditional spiced Indian tea.</p></div><div class="price">&#8377;25</div></article>
+  </section>
+  <footer>&copy; 2026 Campus Cafe | Chitkara University</footer>
+</body>
+</html>
