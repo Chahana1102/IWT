@@ -1,0 +1,5 @@
+Practical 8
+
+Aim: Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+
+Details: Meta tags, favicon, page title, semantic structure, basic SEO.

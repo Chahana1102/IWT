@@ -1,0 +1,5 @@
+Practical 1
+
+Aim: Explain Client-Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+
+Details: Client-server model, working of the web, HTTP request and response, status codes, Network tab of Developer Tools (F12).

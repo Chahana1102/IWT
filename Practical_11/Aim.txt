@@ -1,0 +1,5 @@
+Practical 11
+
+Aim: Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+Details: Three ways of adding CSS, selectors, colors, units, typography, text styling.

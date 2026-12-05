@@ -1,0 +1,5 @@
+Practical 21
+
+Aim: Test a responsive college event webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance.
+
+Details: Cross-browser testing, responsive testing, performance optimization.

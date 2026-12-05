@@ -1,0 +1,5 @@
+Practical 18
+
+Aim: Develop a web page layout using the Bootstrap Grid System and Utility Classes.
+
+Details: Bootstrap grid system and utility classes.

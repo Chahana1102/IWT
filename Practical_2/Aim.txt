@@ -1,0 +1,5 @@
+Practical 2
+
+Aim: Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+Details: HTML5 skeleton, headings, paragraphs, text formatting tags, comments, hyperlinks.

@@ -1,0 +1,5 @@
+Practical 20
+
+Aim: Identify and correct errors (misaligned elements, broken links, HTML and CSS errors) in a college website using Browser Developer Tools, and validate the corrected HTML and CSS code.
+
+Details: Debugging with Developer Tools, HTML and CSS validation.

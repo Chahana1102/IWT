@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 1 - Client-Server Architecture and HTTP</title>
+</head>
+<body>
+  <h1>Practical 1</h1>
+  <p><strong>Aim:</strong> Explain Client-Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.</p>
+
+  <h2>Client-Server Architecture</h2>
+  <p>Client-server architecture is a network model in which work is divided between clients and servers. A client (such as a web browser) requests a resource, and a server stores resources and sends them back in response. The World Wide Web is built on this model.</p>
+
+  <h2>Working of the Web</h2>
+  <ol>
+    <li>The user types a URL in the browser.</li>
+    <li>DNS converts the domain name into an IP address.</li>
+    <li>The browser connects to the server and sends an HTTP request.</li>
+    <li>The server processes it and sends back an HTTP response.</li>
+    <li>The browser requests the CSS, JavaScript and images, then renders the page.</li>
+  </ol>
+
+  <h2>HTTP (HyperText Transfer Protocol)</h2>
+  <p>HTTP is the protocol used for communication between web clients and servers. It is stateless, meaning each request is independent. HTTPS is the secure version, which uses SSL/TLS encryption.</p>
+
+  <h2>HTTP Request</h2>
+  <p>An HTTP request is a message sent by the client (browser) to the server to ask for a resource, such as a webpage, image or form submission. It has a request line (for example GET /index.html HTTP/1.1), request headers (such as Host, User-Agent, Accept) and an optional body. The body carries data and is mostly used with POST requests, while GET requests send data in the URL.</p>
+
+  <h2>HTTP Response</h2>
+  <p>A response has a status line (for example HTTP/1.1 200 OK), response headers (such as Content-Type, Content-Length) and the response body (HTML, JSON or an image).</p>
+
+  <h2>HTTP Status Codes</h2>
+  <table border="1" cellpadding="6" cellspacing="0">
+    <tr><th>Code Range</th><th>Category</th><th>Example</th></tr>
+    <tr><td>1xx</td><td>Informational</td><td>100 Continue</td></tr>
+    <tr><td>2xx</td><td>Success</td><td>200 OK, 201 Created</td></tr>
+    <tr><td>3xx</td><td>Redirection</td><td>301 Moved Permanently, 304 Not Modified</td></tr>
+    <tr><td>4xx</td><td>Client Error</td><td>400 Bad Request, 403 Forbidden, 404 Not Found</td></tr>
+    <tr><td>5xx</td><td>Server Error</td><td>500 Internal Server Error, 503 Service Unavailable</td></tr>
+  </table>
+
+  <h2>Browser Developer Tools</h2>
+  <p>Developer Tools are built-in browser tools used to inspect and debug web pages, opened with F12. The Network tab records every request made by a page and shows its method, status code, headers, response content and loading time. It helps in finding failed requests (such as 404 errors) and slow-loading files.</p>
+
+  <h2>Observation</h2>
+  <p>Using Browser Developer Tools, the communication between the client and the server was observed. The Network tab showed the HTTP requests made by the browser, and on selecting a request, its request headers, response headers, status code (200 OK) and response data were examined.</p>
+</body>
+</html>

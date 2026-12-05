@@ -1,0 +1,5 @@
+Practical 19
+
+Aim: Build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+
+Details: Bootstrap navbar, forms, buttons, cards, grid components.

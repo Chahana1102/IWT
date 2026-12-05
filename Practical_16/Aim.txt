@@ -1,0 +1,5 @@
+Practical 16
+
+Aim: Develop a webpage with pseudo-classes and pseudo-elements, using ::before and ::after to insert decorative or functional content without modifying the HTML.
+
+Details: CSS pseudo-classes, pseudo-elements ::before and ::after.
